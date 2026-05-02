@@ -1,73 +1,46 @@
-# React + TypeScript + Vite
+# Landing Page Smartwatch - ELITE WATCH
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Esta é uma landing page premium desenvolvida para o Smartwatch ELITE WATCH, utilizando as tecnologias mais modernas de desenvolvimento web.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19**: Biblioteca para construção da interface.
+- **Vite**: Build tool e servidor de desenvolvimento ultra-rápido.
+- **Tailwind CSS v4**: Framework de estilização via utilitários (nova versão otimizada).
+- **Framer Motion**: Biblioteca para animações fluidas e interações de scroll.
+- **TypeScript**: Garantia de tipagem e robustez ao código.
 
-## React Compiler
+## 📁 Estrutura do Projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `src/components`: Contém os módulos da página (Hero, Health, Specs, etc).
+- `src/index.css`: Configuração global de estilos e tema do Tailwind v4.
+- `src/App.tsx`: Ponto de entrada e orquestração dos componentes.
 
-## Expanding the ESLint configuration
+## 🛠️ Como Executar Localmente
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/Edson-Alves-Git/landing-page-smartwatch-
+   ```
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+4. Acesse no navegador: `http://localhost:5173` (ou a porta indicada no terminal).
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🌍 Acesso em Outros Locais
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Para acessar este projeto em outros computadores ou ambientes:
+1. Certifique-se de ter o **Node.js** (versão 18 ou superior) instalado.
+2. Siga os passos de execução local acima.
+3. Para deploy (produção), você pode usar plataformas como **Vercel**, **Netlify** ou **GitHub Pages**. Basta conectar seu repositório do GitHub e o build será automático.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🔒 Segurança e DevOps
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- O projeto conta com um arquivo `.gitignore` robusto para evitar o envio de arquivos sensíveis ou desnecessários.
+- Não existem chaves ou segredos expostos no código (hardcoded keys).
+- Estrutura pronta para integração contínua (CI/CD).
